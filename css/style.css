@@ -1,0 +1,513 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #e0f7fa, #b2dfdb);
+    color: #333;
+    direction: rtl;
+    text-align: right;
+}
+
+header {
+    background-color: #00796b;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.title-section {
+    flex: 1;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.back-link {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.back-link:hover {
+    color: #b2dfdb;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+header p {
+    margin: 10px 0 0 0;
+    font-size: 1.2em;
+}
+
+main {
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.icons-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 600px;
+    width: 100%;
+}
+
+.icon-item {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.icon-item:hover {
+    transform: translateY(-5px);
+}
+
+.icon-item a {
+    text-decoration: none;
+    color: #00796b;
+}
+
+.icon-item i {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.icon-item p {
+    margin: 0;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #00796b;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.form-container {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    max-width: 500px;
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.input-with-icon {
+    position: relative;
+}
+
+.input-with-icon input {
+    padding-left: 40px; /* مساحة للأيقونة في RTL */
+}
+
+.input-with-icon i {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #00796b;
+    pointer-events: none;
+}
+
+button {
+    background-color: #00796b;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #004d40;
+}
+
+.search-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.search-link a {
+    color: #00796b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.teachers-list {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    max-width: 500px;
+    width: 100%;
+}
+
+.teachers-list h2 {
+    margin-top: 0;
+}
+
+.teachers-list ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.teachers-list li {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.teacher-info {
+    display: flex;
+    gap: 20px;
+    flex: 1;
+}
+
+.field {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.field i {
+    color: #00796b;
+    font-size: 1.1em;
+}
+
+.field span {
+    font-weight: 500;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+.actions button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2em;
+    padding: 5px;
+    border-radius: 3px;
+}
+
+.edit-btn {
+    color: #00796b;
+}
+
+.edit-btn:hover {
+    background-color: #e0f2f1;
+}
+
+.delete-btn {
+    color: #d32f2f;
+}
+
+.delete-btn:hover {
+    background-color: #ffebee;
+}
+
+.search-container {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    max-width: 500px;
+    width: 100%;
+    margin-bottom: 40px;
+    display: flex;
+    gap: 10px;
+}
+
+#searchInput {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+#searchBtn {
+    background-color: #00796b;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+#searchBtn:hover {
+    background-color: #004d40;
+}
+
+.results-container {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    max-width: 500px;
+    width: 100%;
+}
+
+.results-container h2 {
+    margin-top: 0;
+}
+
+.results-container ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.results-container li {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.achievements-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 800px;
+    width: 100%;
+}
+
+.achievement-item {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.achievement-item:hover {
+    transform: translateY(-5px);
+}
+
+.achievement-item i {
+    font-size: 3em;
+    color: #00796b;
+    margin-bottom: 10px;
+}
+
+.achievement-item h3 {
+    margin: 10px 0;
+    color: #00796b;
+}
+
+.achievement-item p {
+    margin: 0;
+    color: #555;
+}
+
+.evaluation-container {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    max-width: 500px;
+    width: 100%;
+}
+
+.stars {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.stars input {
+    display: none;
+}
+
+.stars label {
+    font-size: 2em;
+    color: #ddd;
+    cursor: pointer;
+}
+
+.stars input:checked ~ label,
+.stars label:hover,
+.stars label:hover ~ label {
+    color: #ffc107;
+}
+
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    resize: vertical;
+}
+.results-container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    max-width: 1000px;
+    width: 100%;
+}
+
+.chart-section {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+}
+
+.chart-section h2 {
+    margin-top: 0;
+    color: #00796b;
+}
+
+.chart-section canvas {
+    max-width: 100%;
+    height: 300px;
+}
+
+.summary-section {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+.summary-section h2 {
+    margin-top: 0;
+    color: #00796b;
+}
+
+.summary-section ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.summary-section li {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+.results-link {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.1);
+    transition: background-color 0.3s;
+}
+
+.results-link:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.results-list {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    max-width: 500px;
+    width: 100%;
+    margin-top: 40px;
+}
+
+.results-list h2 {
+    margin-top: 0;
+}
+
+.result-item {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 5px;
+}
+
+.result-item h3 {
+    margin: 0 0 10px 0;
+    color: #00796b;
+}
+
+.result-item p {
+    margin: 5px 0;
+}
+
+.result-item ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.result-item li {
+    padding: 5px 0;
+    border-bottom: 1px solid #f5f5f5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.delete-result-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #d32f2f;
+    font-size: 1em;
+    padding: 5px;
+    border-radius: 3px;
+}
+
+.delete-result-btn:hover {
+    background-color: #ffebee;
+}

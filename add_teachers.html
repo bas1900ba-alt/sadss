@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إدخال الأسماء المعلمين</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="back-link">
+                <i class="fas fa-arrow-right"></i> الرجوع
+            </a>
+            <div>
+                <h1>إدخال الأسماء المعلمين</h1>
+                <p>مشروع الإجادة التربوية</p>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="form-container">
+            <form id="teacherForm">
+                <div class="form-group">
+                    <label for="name">الاسم:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="id">رقم الوظيفي:</label>
+                    <input type="text" id="id" name="id" required>
+                </div>
+                <div class="form-group">
+                    <label for="specialty">تخصص الدراسي:</label>
+                    <input type="text" id="specialty" name="specialty" required>
+                </div>
+                <button type="submit">إضافة المعلم</button>
+            </form>
+        </div>
+        <div class="teachers-list">
+            <h2>قائمة المعلمين</h2>
+            <ul id="teachersList"></ul>
+        </div>
+        <div class="results-list">
+            <h2>قائمة النتائج المسجلة</h2>
+            <div id="resultsContainer"></div>
+        </div>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>
